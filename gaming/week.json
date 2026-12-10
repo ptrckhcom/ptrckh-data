@@ -1,5 +1,10 @@
 [
   {
+    "title": "Gaming-News – Donnerstag, 10.12.2026",
+    "createdAt": "2026-12-10T21:10:12+01:00",
+    "markdown": "# Gaming-News – Donnerstag, 10.12.2026\n\ngamefront.de war heute nicht abrufbar: Der Seitenabruf wurde blockiert (PROVENANCE_REQUIRED – Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet). Eine Ersatzsuche per WebSearch (nicht gamefront.de) lieferte keine Meldungen, die sich sicher dem Zeitraum 09.12., 21:00 Uhr, bis 10.12., 21:00 Uhr, zuordnen lassen. Daher heute keine Meldungen.\n"
+  },
+  {
     "title": "Gaming-News – Mittwoch, 09.12.2026",
     "createdAt": "2026-12-09T21:10:08+01:00",
     "markdown": "# Gaming-News – Mittwoch, 09.12.2026\n\ngamefront.de war heute nicht abrufbar: Der Seitenabruf wurde blockiert (PROVENANCE_REQUIRED – Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet). Eine Ersatzsuche per WebSearch (nicht gamefront.de) lieferte keine Meldungen, die sich sicher dem Zeitraum 08.12., 21:00 Uhr, bis 09.12., 21:00 Uhr, zuordnen lassen. Daher heute keine Meldungen.\n"
@@ -28,10 +33,5 @@
     "title": "Gaming-News – Freitag, 04.12.2026",
     "createdAt": "2026-12-04T21:10:17+01:00",
     "markdown": "# Gaming-News – Freitag, 04.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (der Abruf der Startseite wurde nicht freigegeben), daher gibt es heute keine Meldungen aus dem Zeitraum seit gestern 21:00 Uhr. Eine kurze Gegenprobe per Websuche ergab keine eindeutig in diesen Zeitraum fallenden Meldungen zu Shenmue, Hardware, Nintendo oder Xbox First-Party/Game Pass."
-  },
-  {
-    "title": "Gaming-News – Donnerstag, 03.12.2026",
-    "createdAt": "2026-12-03T21:12:26+01:00",
-    "markdown": "# Gaming-News – Donnerstag, 03.12.2026\n\n⚠️ **gamefront.de war heute nicht erreichbar** – der Abruf scheiterte (Zugriffsanfrage für die Seite blieb unbeantwortet). Die folgenden Meldungen stammen **nicht von gamefront.de**, sondern aus einer Websuche; im Zeitraum gab es dabei keine Shenmue-News.\n\n## 🖥️ Hardware & Systemupdates\n\n**PS5-Firmware 26.08-14.40.00 verfügbar:** Sony verteilt seit heute das erste PS5-Systemupdate im Dezember (ca. 1,3 GB) mit Sicherheitskorrekturen sowie Verbesserungen an Leistung und Stabilität. Ob es für GTA 6 Pflicht ist, wird unterschiedlich berichtet. (Quelle: Push Square) https://www.pushsquare.com/news/2026/12/new-ps5-firmware-update-live-now-with-even-more-security-fixes\n\n## 🟩 Xbox First-Party & Game Pass\n\n**Überraschung: ARC Raiders ab sofort im Game Pass:** Seit heute (3.12.) ist ARC Raiders für Game Pass Ultimate, Premium und PC Game Pass auf Xbox Series X|S und PC spielbar, inklusive Xbox Play Anywhere. Ebenfalls neu: FreeStyle Football 2 (Ultimate/PC) und das PC-exklusive Dumpster Gang. (Quelle: Xbox Wire / Pure Xbox) https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/\n"
   }
 ]
