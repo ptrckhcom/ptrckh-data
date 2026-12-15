@@ -1,5 +1,10 @@
 [
   {
+    "title": "Gaming-News – Dienstag, 15.12.2026",
+    "createdAt": "2026-12-15T21:16:00+01:00",
+    "markdown": "# Gaming-News – Dienstag, 15.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (der Abruf der Startseite scheiterte, weil die Zugriffsfreigabe für die URL nicht rechtzeitig erteilt wurde). Eine kurze Ersatzsuche per WebSearch (nicht gamefront.de) ergab keine belastbar datierten relevanten Meldungen aus dem Zeitraum seit gestern 21:00 Uhr – daher heute keine News.\n"
+  },
+  {
     "title": "Gaming-News – Montag, 14.12.2026",
     "createdAt": "2026-12-14T21:10:11+01:00",
     "markdown": "# Gaming-News – Montag, 14.12.2026\n\ngamefront.de war in diesem Lauf nicht abrufbar (Abruf wurde verweigert: Berechtigungsanfrage nicht rechtzeitig beantwortet). Eine ergänzende WebSearch (nicht gamefront.de) ergab für den Zeitraum 13.12., 21:00 Uhr bis 14.12., 21:00 Uhr keine belastbar datierten relevanten Meldungen zu Shenmue, Hardware, Nintendo oder Xbox/Game Pass."
@@ -28,10 +33,5 @@
     "title": "Gaming-News – Mittwoch, 09.12.2026",
     "createdAt": "2026-12-09T21:10:08+01:00",
     "markdown": "# Gaming-News – Mittwoch, 09.12.2026\n\ngamefront.de war heute nicht abrufbar: Der Seitenabruf wurde blockiert (PROVENANCE_REQUIRED – Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet). Eine Ersatzsuche per WebSearch (nicht gamefront.de) lieferte keine Meldungen, die sich sicher dem Zeitraum 08.12., 21:00 Uhr, bis 09.12., 21:00 Uhr, zuordnen lassen. Daher heute keine Meldungen.\n"
-  },
-  {
-    "title": "Gaming-News – Dienstag, 08.12.2026",
-    "createdAt": "2026-12-08T21:10:08+01:00",
-    "markdown": "# Gaming-News – Dienstag, 08.12.2026\n\ngamefront.de war heute nicht erreichbar (Abruf wurde abgelehnt: „The permission request for this URL was not answered in time“), daher konnten keine Artikel aus dem Zeitraum 07.12., 21:00 Uhr, bis 08.12., 21:00 Uhr, ausgewertet werden. Eine ergänzende Websuche lieferte keine Meldungen, die sich sicher diesem Zeitraum zuordnen ließen – daher heute kein Briefing-Inhalt."
   }
 ]
