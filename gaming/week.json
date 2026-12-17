@@ -1,5 +1,10 @@
 [
   {
+    "title": "Gaming-News – Donnerstag, 17.12.2026",
+    "createdAt": "2026-12-17T21:15:10+01:00",
+    "markdown": "# Gaming-News – Donnerstag, 17.12.2026\n\n⚠️ gamefront.de war heute nicht abrufbar (Seitenzugriff wurde nicht freigegeben: „PROVENANCE_REQUIRED“). Für den Zeitraum 16.12., 21:00 Uhr, bis 17.12., 21:00 Uhr, liegen daher keine geprüften gamefront.de-Meldungen vor. Eine Ersatzsuche im Web ergab keine belastbaren neuen Meldungen zu Shenmue, Hardware, Nintendo oder Xbox First-Party/Game Pass aus diesem Zeitraum."
+  },
+  {
     "title": "Gaming-News – Mittwoch, 16.12.2026",
     "createdAt": "2026-12-16T21:21:00+01:00",
     "markdown": "# Gaming-News – Mittwoch, 16.12.2026\n\ngamefront.de konnte in diesem Lauf nicht abgerufen werden (Seitenabruf wurde vom Abruf-Tool ohne Freigabe blockiert), daher liegen keine geprüften Artikel für den Zeitraum 15.12., 21:00 Uhr bis 16.12., 21:00 Uhr vor. Eine ergänzende Websuche (nicht gamefront.de) ergab keine eindeutig datierten relevanten Meldungen aus diesem Zeitraum."
@@ -28,10 +33,5 @@
     "title": "Gaming-News – Freitag, 11.12.2026",
     "createdAt": "2026-12-11T21:10:08+01:00",
     "markdown": "# Gaming-News – Freitag, 11.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (Zugriff auf die Seite wurde nicht freigegeben). Eine ergänzende Websuche lieferte keine verifizierbaren Meldungen aus dem Zeitraum seit gestern 21:00 Uhr – heute daher keine News."
-  },
-  {
-    "title": "Gaming-News – Donnerstag, 10.12.2026",
-    "createdAt": "2026-12-10T21:10:12+01:00",
-    "markdown": "# Gaming-News – Donnerstag, 10.12.2026\n\ngamefront.de war heute nicht abrufbar: Der Seitenabruf wurde blockiert (PROVENANCE_REQUIRED – Berechtigungsanfrage für die URL nicht rechtzeitig beantwortet). Eine Ersatzsuche per WebSearch (nicht gamefront.de) lieferte keine Meldungen, die sich sicher dem Zeitraum 09.12., 21:00 Uhr, bis 10.12., 21:00 Uhr, zuordnen lassen. Daher heute keine Meldungen.\n"
   }
 ]
