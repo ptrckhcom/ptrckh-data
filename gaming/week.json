@@ -1,5 +1,10 @@
 [
   {
+    "title": "Gaming-News – Mittwoch, 23.12.2026",
+    "createdAt": "2026-12-23T21:15:18+01:00",
+    "markdown": "# Gaming-News – Mittwoch, 23.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (Seitenabruf wurde vom Berechtigungssystem nicht freigegeben), daher konnten für den Zeitraum 22.12., 21:00 Uhr bis 23.12., 21:00 Uhr keine Meldungen geprüft werden. Eine ergänzende Websuche (nicht gamefront.de) ergab keine eindeutig in diesem Zeitraum datierten relevanten Meldungen.\n"
+  },
+  {
     "title": "Gaming-News – Dienstag, 22.12.2026",
     "createdAt": "2026-12-22T21:15:20+01:00",
     "markdown": "# Gaming-News – Dienstag, 22.12.2026\n\ngamefront.de war heute nicht abrufbar (Startseite und News-Übersicht wurden beim Abruf blockiert), daher gibt es für den Zeitraum 21.12., 21:00 Uhr, bis heute 21:00 Uhr keine geprüften Meldungen. Eine kurze Websuche (nicht gamefront.de) brachte keine belastbaren, auf diesen Zeitraum datierten Meldungen zu Shenmue, Hardware, Nintendo oder Xbox/Game Pass."
@@ -28,10 +33,5 @@
     "title": "Gaming-News – Donnerstag, 17.12.2026",
     "createdAt": "2026-12-17T21:15:10+01:00",
     "markdown": "# Gaming-News – Donnerstag, 17.12.2026\n\n⚠️ gamefront.de war heute nicht abrufbar (Seitenzugriff wurde nicht freigegeben: „PROVENANCE_REQUIRED“). Für den Zeitraum 16.12., 21:00 Uhr, bis 17.12., 21:00 Uhr, liegen daher keine geprüften gamefront.de-Meldungen vor. Eine Ersatzsuche im Web ergab keine belastbaren neuen Meldungen zu Shenmue, Hardware, Nintendo oder Xbox First-Party/Game Pass aus diesem Zeitraum."
-  },
-  {
-    "title": "Gaming-News – Mittwoch, 16.12.2026",
-    "createdAt": "2026-12-16T21:21:00+01:00",
-    "markdown": "# Gaming-News – Mittwoch, 16.12.2026\n\ngamefront.de konnte in diesem Lauf nicht abgerufen werden (Seitenabruf wurde vom Abruf-Tool ohne Freigabe blockiert), daher liegen keine geprüften Artikel für den Zeitraum 15.12., 21:00 Uhr bis 16.12., 21:00 Uhr vor. Eine ergänzende Websuche (nicht gamefront.de) ergab keine eindeutig datierten relevanten Meldungen aus diesem Zeitraum."
   }
 ]
