@@ -1,5 +1,10 @@
 [
   {
+    "title": "Gaming-News – Samstag, 26.12.2026",
+    "createdAt": "2026-12-26T21:18:00+01:00",
+    "markdown": "# Gaming-News – Samstag, 26.12.2026\n\nFeiertagsbedingt sehr ruhiger Tag – keine Meldungen zu Shenmue, Nintendo oder Xbox First-Party/Game Pass im Zeitraum.\n\n## 🖥️ Hardware & Systemupdates\n\n**PS5-Firmware 14.42 bereits geknackt**\nRund eine Woche nach Release läuft ein browserbasierter Jailbreak („ElNino“) auf der aktuellen PS5-Systemsoftware v14.42. Der Exploit lebt nur im RAM und ist nach dem Ausschalten der Konsole weg; ein Fix von Sony steht noch aus.\nhttps://www.tweaktown.com/news/115465/ps5s-newest-firmware-jailbroken-as-sony-faces-growing-security-issues/index.html\n\n## 📌 Kurz notiert\n\n**GTA 6: Markenanmeldung „SixM“**\nTake-Two hat die Marke „SixM“ angemeldet – das deutet auf eigene Multiplayer-Server im Stil von FiveM für GTA 6 hin; GTA 6 Online und die PC-Version sind weiterhin nicht erschienen.\nhttps://www.tweaktown.com/news/115462/sixm-trademark-filed-as-rockstar-prepares-gta-6-online-and-pc-port/index.html"
+  },
+  {
     "title": "Gaming-News – Freitag, 25.12.2026",
     "createdAt": "2026-12-25T21:15:00+01:00",
     "markdown": "# Gaming-News – Freitag, 25.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (Seitenabruf wurde vom Berechtigungssystem nicht freigegeben), daher konnten für den Zeitraum 24.12., 21:00 Uhr bis 25.12., 21:00 Uhr keine Meldungen geprüft werden. Eine ergänzende Websuche (nicht gamefront.de) ergab keine eindeutig in diesem Zeitraum datierten relevanten Meldungen.\n"
@@ -28,10 +33,5 @@
     "title": "Gaming-News – Sonntag, 20.12.2026",
     "createdAt": "2026-12-20T21:21:00+01:00",
     "markdown": "# Gaming-News – Sonntag, 20.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (der Seitenabruf wurde nicht freigegeben), daher konnten die Artikel seit gestern 21:00 Uhr nicht geprüft werden. Eine ergänzende Websuche (nicht gamefront.de) ergab keine belegbaren relevanten Meldungen aus diesem Zeitraum.\n"
-  },
-  {
-    "title": "Gaming-News – Samstag, 19.12.2026",
-    "createdAt": "2026-12-19T21:15:04+01:00",
-    "markdown": "# Gaming-News – Samstag, 19.12.2026\n\n⚠️ gamefront.de war in diesem Lauf nicht abrufbar (Abruf von https://www.gamefront.de/news/ blockiert: „PROVENANCE_REQUIRED“, Zugriffsfreigabe nicht rechtzeitig erteilt). Die Artikel seit gestern 21:00 Uhr konnten daher nicht geprüft werden. Eine ergänzende Websuche (nicht gamefront.de) ergab keine belastbar auf diesen Zeitraum datierten Meldungen zu Shenmue, Hardware, Nintendo oder Xbox First-Party/Game Pass."
   }
 ]
