@@ -1,5 +1,10 @@
 [
   {
+    "title": "Gaming-News – Donnerstag, 31.12.2026",
+    "createdAt": "2026-12-31T21:12:00+01:00",
+    "markdown": "# Gaming-News – Donnerstag, 31.12.2026\n\nSilvester-Ruhe: keine Meldungen zu Shenmue, Xbox First-Party/Game Pass, System-Firmware oder Nintendo-First-Party-Spielen für Switch/Switch 2 im Zeitraum.\n\n## 🖥️ Hardware & Systemupdates\n\n**PlayStation Portal: Hack bringt Android 15 aufs Gerät (inoffiziell)**\nEntwickler TheFloW hat mit „Q-HEN“ ein Open-Source-Projekt veröffentlicht, das den Bootloader der ursprünglichen PlayStation Portal entsperrt und Android 15 installierbar macht (Snapdragon SG4150P, 4 GB RAM). Funktioniert nur bis Firmware 7.3.0 – Sony hat die Lücken mit 7.3.2/8.0.0 geschlossen –, nicht auf der 128-GB-Revision, und löscht alle Nutzerdaten.\nhttps://www.tweaktown.com/news/115507/playstation-portal-can-now-run-android-15-thanks-to-developer-theflows-new-q-hen-project/index.html\n\n## 🍄 Nintendo\n\n**Fire Emblem Shadows: Version 2.3.0 und Neujahrs-Event**\nNintendos Mobile-Ableger bekommt Update 2.3.0 mit neuen Support-Gesprächen und Menü-Anpassungen, dazu den Season-Pass „Veyle: Ambivalenz“ und ein Neujahrs-Event. Fire Emblem Heroes startet parallel ab 1.1. Neujahrs-Spezialhelden.\nhttps://www.ntower.de/news/100670-fire-emblem-shadows-veyle-ambivalenz-und-neujahrsfeier-jetzt-verf%C3%BCgbar/\n\n**Slime Rancher 2 kommt am 12. Januar für Switch 2**\nLaut eShop-Eintrag erscheint Slime Rancher 2 am 12.01.2027 auf der Switch 2 (Nintendo Life nennt den 13.01.).\nhttps://www.ntower.de/news/100665-slime-rancher-2-erkundet-am-12-januar-die-nintendo-switch-2/\n"
+  },
+  {
     "title": "Gaming-News – Mittwoch, 30.12.2026",
     "createdAt": "2026-12-30T21:17:00+01:00",
     "markdown": "# Gaming-News – Mittwoch, 30.12.2026\n\nRuhiger Tag zwischen den Feiertagen – keine Meldungen zu Shenmue, Xbox First-Party/Game Pass oder neuen Systemupdates im Zeitraum.\n\n## 🖥️ Hardware & Systemupdates\n\n**Xbox: Lunar-New-Year-Controller schließt Breaker-Serie ab**\nMicrosoft zeigt den Xbox Wireless Controller „Lunar New Year Special Edition“ (Rot/Metallic-Gold, goldenes D-Pad, strukturierte Grips) als vierten und letzten Breaker-Series-Pad. Release am 26.01.2027 für 79,99 $, Vorbestellungen ab nächster Woche im Microsoft Store.\nhttps://gamereactor.eu/xbox-lunar-new-year-special-edition-controller\n\n**Gerücht/unbestätigt: Hinweise auf PS6- und PS-Handheld-Chips**\nIn unveröffentlichten AMD-RDNA-5-Treibern tauchten die Kennungen „AT Lite1 B0“ und „ATLite3“ auf, die womöglich zum PS6-APU („Orion“) und zum Handheld („Canis“) gehören – das könnte auf einen früheren Start (evtl. Ende 2027) hindeuten. Sony hat nichts bestätigt.\nhttps://www.notebookcheck.net/PS6-console-and-handheld-AMD-chips-possibly-spotted-hinting-at-earlier-release-date.1492285.0.html\n\n## 🍄 Nintendo\n\n**Professor Layton und die Neue Welt des Dampfes: Update 1.0.3**\nLevel-5 kündigt Version 1.0.3 an (Beispielrätsel in den Daily-Puzzle-Tutorials, bessere Antworterkennung, Text- und Übersetzungskorrekturen, Bugfixes). PS5 und Steam bekommen es diese Woche, Switch und Switch 2 erst „zu einem späteren Zeitpunkt“.\nhttps://www.nintendolife.com/news/2026/12/professor-layton-and-the-new-world-of-steam-update-announced-for-switch-1-and-2-here-are-the-patch-notes\n"
@@ -28,10 +33,5 @@
     "title": "Gaming-News – Freitag, 25.12.2026",
     "createdAt": "2026-12-25T21:15:00+01:00",
     "markdown": "# Gaming-News – Freitag, 25.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (Seitenabruf wurde vom Berechtigungssystem nicht freigegeben), daher konnten für den Zeitraum 24.12., 21:00 Uhr bis 25.12., 21:00 Uhr keine Meldungen geprüft werden. Eine ergänzende Websuche (nicht gamefront.de) ergab keine eindeutig in diesem Zeitraum datierten relevanten Meldungen.\n"
-  },
-  {
-    "title": "Gaming-News – Donnerstag, 24.12.2026",
-    "createdAt": "2026-12-24T21:15:05+01:00",
-    "markdown": "# Gaming-News – Donnerstag, 24.12.2026\n\ngamefront.de war bei diesem Lauf nicht abrufbar (Seitenabruf wurde vom Berechtigungssystem nicht freigegeben), daher konnten für den Zeitraum 23.12., 21:00 Uhr bis 24.12., 21:00 Uhr keine Meldungen geprüft werden. Eine ergänzende Websuche (nicht gamefront.de) ergab keine eindeutig in diesem Zeitraum datierten relevanten Meldungen.\n"
   }
 ]
